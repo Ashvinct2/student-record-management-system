@@ -3,7 +3,6 @@
 ## Description
 
 A menu-driven Student Record Management System developed using C programming.
-
 The project uses a Singly Linked List and Dynamic Memory Allocation to manage student records.
 
 ## Features
